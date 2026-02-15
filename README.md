@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -64,3 +65,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# smart-restoPFA
+Projet Smart Resto pour la gestion des commandes et du menu d'un restaurant, utilisant des microservices avec Spring Boot, Laravel et .Net pour le backend, et Angular pour le frontend.
+>>>>>>> bab59b73ca342bd00f67a08a64fbe22c02da4555
